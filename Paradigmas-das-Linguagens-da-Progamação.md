@@ -3,7 +3,7 @@
 
 <h1 align="center">Conteúdo Apresentado</h1>
 <br>
-<p align="center">Nessa Wiki são apresentados os conceitos de programação funcional em JavaScript e tópicos e que irão lhe ajudar a entender melhor sobre cada caso e coisas que você deve observar ao começar a utilizar para ter mais fluidez ao usar programação funcional</p>
+<p align="center">Nessa Wiki são apresentados os conceitos de programação funcional em JavaScript e tópicos que irão lhe ajudar a entender melhor sobre cada caso e coisas que você deve observar ao começar a utilizar para ter mais fluidez ao usar programação funcional</p>
 <br>
 <h3 align="center">O que é Progamação Funcional?</h3>
 <p align="center">Programação funcional é um paradigma de programação, mindset o qual você pode adotar para ter um melhor desempenho na hora da construção de seus códigos.</p>
@@ -39,7 +39,7 @@
 
 <h3 align="center">Coisas que devemos evitar</h3>
 <br>
-> Nós devemos evitar usar for, while dentre outas. Ao invés de utilizar elas nós podemos usar funções de ordem superior, que seriam, Map, Reduce e Filter. Elas recebem como entrada não apenas a lista que você quis fazer, mas a função a qual você irá aplicar a ela.
+> Nós devemos evitar usar for, while dentre outras. Ao invés de utilizar elas nós podemos usar funções de ordem superior, que seriam, Map, Reduce e Filter. Elas recebem como entrada não apenas a lista que você quis fazer, mas a função a qual você irá aplicar a ela.
 <br>
 Exemplo:
 <br>
