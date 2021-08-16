@@ -88,4 +88,5 @@ link: https://ramdajs.com
 
 * Lodash<br>
 link: http://ramdsajs.com/
-
+<br>
+<p align="center">Feito por: <a href="https://github.com/felipecal">Felipe Caldas</a></p>
