@@ -1,11 +1,13 @@
-<h1 align="center">Bem Vindo ao Paradigmas das Linguagens da Progamação wiki!</h1>
+<h1 align="center">Bem Vindo ao Paradigmas das Linguagens da Programação wiki!</h1>
 <br>
 
 <h1 align="center">Conteúdo Apresentado</h1>
 <br>
-<p align="center">Nessa Wiki são apresentados os conceitos de programação funcional em JavaScript e tópicos que irão lhe ajudar a entender melhor sobre cada caso e coisas que você deve observar ao começar a utilizar para ter mais fluidez ao usar programação funcional</p>
+<p align="center">Essa Wiki é uma resenha do video da Anjana Vakil, que aconteceu JSUnconf.</p>
 <br>
-<h3 align="center">O que é Progamação Funcional?</h3>
+<p align="center">Nessa Wiki são apresentados os conceitos de programação funcional em JavaScript e tópicos que irão lhe ajudar a entender melhor sobre cada caso e coisas que você deve observar ao começar a utilizar para ter mais fluidez ao usar programação funcional.</p>
+<br>
+<h3 align="center">O que é Programação Funcional?</h3>
 <p align="center">Programação funcional é um paradigma de programação, mindset o qual você pode adotar para ter um melhor desempenho na hora da construção de seus códigos.</p>
 <br>
 <p align="center">Está englobado dentro de programação funcional os seguintes tópicos:</p>
