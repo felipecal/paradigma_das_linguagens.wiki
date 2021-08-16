@@ -3,7 +3,7 @@
 
 <h1 align="center">Conteúdo Apresentado</h1>
 <br>
-<p align="center">Essa Wiki é uma resenha do video da Anjana Vakil, que aconteceu JSUnconf.</p>
+<p align="center">Essa wiki é uma resenha da palestra da Anjana Vakil, que aconteceu JSUnconf.</p>
 <br>
 <p align="center">Nessa Wiki são apresentados os conceitos de programação funcional em JavaScript e tópicos que irão lhe ajudar a entender melhor sobre cada caso e coisas que você deve observar ao começar a utilizar para ter mais fluidez ao usar programação funcional.</p>
 <br>
